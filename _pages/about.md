@@ -15,7 +15,7 @@ My thesis investigates approaches to enhance the robustness of AI models, with a
 
 # 📰 News & Updates
 
-- **Sep 2025** – 🎉 *GHOST: Hallucination-Inducing Image Generation for Multimodal LLMs* released as an **arXiv Preprint**  
+- **Sep 2025** – 🎉 *GHOST: Hallucination-Inducing Image Generation for Multimodal LLMs* accepted at **ICLR 2026**  
   **Authors:** **A. Yazdan Parast\***, P. Hosseini\*, H. Asadollahzadeh, A. Soltani Moakhar, B. Azam, S. Feizi, N. Akhtar  
 
 - **Jun 2025** – 🎉 *DDB: Diffusion Driven Balancing to Address Spurious Correlations* accepted at **ICCV 2025**. [Project Page](https://arianyp.github.io/Diffusion-Driven-Balancing/)  
