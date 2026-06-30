@@ -15,6 +15,9 @@ My thesis investigates approaches to enhance the robustness of AI models, with a
 
 # 📰 News & Updates
 
+- **Jun 2026** – 🎉 *GHSFM: Hard-Set-Guided Feature-Space Meta-Learning for Robust Classification under Spurious Correlations* accepted at **ECCV 2026**  [Project Page](https://arianyp.github.io/Feature-Space-Meta-Learning/)  
+  **Authors:** **A. Yazdan Parast**, K. Islam, S. Won, B. Azam, N. Akhtar.   
+
 - **Sep 2025** – 🎉 *GHOST: Hallucination-Inducing Image Generation for Multimodal LLMs* accepted at **ICLR 2026**  
   **Authors:** **A. Yazdan Parast\***, P. Hosseini\*, H. Asadollahzadeh, A. Soltani Moakhar, B. Azam, S. Feizi, N. Akhtar  
 
