@@ -183,7 +183,13 @@
   </section>
 
   <footer>
-    <p>{{ author.name }} · <a href="mailto:{{ author.email }}">{{ author.email }}</a></p>
+    <p>&copy; {{ site.time | date: '%Y' }} {{ author.name }} · <a href="mailto:{{ author.email }}">{{ author.email }}</a></p>
+    <p class="credits">
+      Design adapted from <a href="https://sudoparsa.github.io/" target="_blank" rel="noopener">Parsa Hosseini's website</a> ·
+      Built with <a href="https://jekyllrb.com" target="_blank" rel="noopener nofollow">Jekyll</a> and
+      <a href="https://github.com/academicpages/academicpages.github.io" target="_blank" rel="noopener">AcademicPages</a>,
+      a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" target="_blank" rel="noopener nofollow">Minimal Mistakes</a>
+    </p>
   </footer>
 
 </div>

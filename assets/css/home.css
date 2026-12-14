@@ -175,6 +175,7 @@ footer {
 }
 footer a { color: var(--text-soft); text-decoration: none; }
 footer a:hover { color: var(--accent); }
+footer .credits { margin-top: 6px; font-size: .78rem; }
 
 .subhead {
   font-size: .82rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
