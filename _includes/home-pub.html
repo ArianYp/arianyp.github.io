@@ -1,19 +1,24 @@
 {%- assign pub = include.pub -%}
-<div class="pub">
-  <div class="pub-top">
-    <div class="pub-title"><a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a></div>
-    <div class="pub-venues">
-      {%- for badge in pub.badges %}
-      <span class="venue{% if badge.style %} {{ badge.style }}{% endif %}">{{ badge.label }}</span>
+<li>
+  <span class="when venue">
+    {%- for badge in pub.badges -%}
+      {%- unless badge.style == "spotlight" -%}<span>{{ badge.label }}</span>{%- endunless -%}
+    {%- endfor -%}
+  </span>
+  <div>
+    <a class="pub-title" href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>
+    {%- for badge in pub.badges -%}
+      {%- if badge.style == "spotlight" %}
+      <span class="highlight">{{ badge.label }}</span>
+      {%- endif -%}
+    {%- endfor %}
+    <div class="pub-authors">{{ pub.authors }}</div>
+    {%- if pub.links %}
+    <div class="pub-links">
+      {%- for link in pub.links %}
+      <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
       {%- endfor %}
     </div>
+    {%- endif %}
   </div>
-  <div class="pub-authors">{{ pub.authors }}</div>
-  {%- if pub.links %}
-  <div class="pub-links">
-    {%- for link in pub.links %}
-    <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
-    {%- endfor %}
-  </div>
-  {%- endif %}
-</div>
+</li>

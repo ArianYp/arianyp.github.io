@@ -7,7 +7,7 @@ interests:
 experience:
   - when: "Oct 2025 – Present"
     what: "Graduate Research Assistant"
-    where: "Wellcome Sanger Institute"
+    where: "Wellcome Sanger Institute, University of Cambridge"
     note: "Discrete diffusion, efficient sequence generation, flow matching · Supervisor: Mo Lotfollahi"
   - when: "Oct 2024 – Present"
     what: "Graduate Research Assistant"
@@ -19,12 +19,14 @@ experience:
     note: "Spurious-correlation mitigation and out-of-distribution evaluation · Supervisor: Mahdieh Soleymani Baghshah"
 
 education:
-  - what: "PhD in Computer Science"
+  - when: "Oct 2024 – Present"
+    what: "PhD in Computer Science"
     where: "The University of Melbourne"
-    note: "Oct 2024 – Present (expected Apr 2028) · Thesis: Improving Robustness of Machine Perception by Intervention"
-  - what: "BSc in Computer Engineering"
+    note: "Expected Apr 2028 · Thesis: Improving Robustness of Machine Perception by Intervention"
+  - when: "Sep 2019 – Feb 2024"
+    what: "BSc in Computer Engineering"
     where: "Sharif University of Technology"
-    note: "Sep 2019 – Feb 2024 · GPA (2022–2024): 19.69/20"
+    note: "GPA (2022–2024): 19.69/20"
 
 awards:
   - "<b>Best Student Paper Runner-up</b>, DICTA 2026"

@@ -89,7 +89,7 @@ preprints:
     badges:
       - label: "Preprint"
         style: preprint
-    authors: "Andrea Rubbi, Amir Akbarnejad, Mohammad Vali Sanian, <b>Aryan Yazdan Parast</b>, Hesam Asadollahzadeh, Arian Amani, Naveed Akhtar, S. Cooper, A. Bassett, Pietro Liò, Lassi Paavolainen, Sattar Vakili, Mohammad Lotfollahi"
+    authors: "Andrea Rubbi*, Amir Akbarnejad*, Mohammad Vali Sanian*, <b>Aryan Yazdan Parast*</b>, Hesam Asadollahzadeh, Arian Amani, Naveed Akhtar, S. Cooper, A. Bassett, Pietro Liò, Lassi Paavolainen, Sattar Vakili, Mohammad Lotfollahi"
     links:
       - label: arXiv
         url: https://arxiv.org/abs/2601.11827
