@@ -1,0 +1,39 @@
+# Homepage sections below Publications.
+interests:
+  - Generative Models
+  - Multimodal Learning
+  - Trustworthy AI
+
+experience:
+  - when: "Oct 2025 – Present"
+    what: "Graduate Research Assistant"
+    where: "Wellcome Sanger Institute"
+    note: "Discrete diffusion, efficient sequence generation, flow matching · Supervisor: Mo Lotfollahi"
+  - when: "Oct 2024 – Present"
+    what: "Graduate Research Assistant"
+    where: "The University of Melbourne"
+    note: "Multimodal hallucinations, text-to-image alignment, world models, robustness under spurious correlations"
+  - when: "May 2023 – Feb 2024"
+    what: "Research Assistant"
+    where: "ML Lab, Sharif University of Technology"
+    note: "Spurious-correlation mitigation and out-of-distribution evaluation · Supervisor: Mahdieh Soleymani Baghshah"
+
+education:
+  - what: "PhD in Computer Science"
+    where: "The University of Melbourne"
+    note: "Oct 2024 – Present (expected Apr 2028) · Thesis: Improving Robustness of Machine Perception by Intervention"
+  - what: "BSc in Computer Engineering"
+    where: "Sharif University of Technology"
+    note: "Sep 2019 – Feb 2024 · GPA (2022–2024): 19.69/20"
+
+awards:
+  - "<b>Best Student Paper Runner-up</b>, DICTA 2026"
+  - "<b>Rowden White Scholarship</b>, The University of Melbourne (2025)"
+  - "<b>Melbourne Research Scholarship</b>, The University of Melbourne"
+
+teaching:
+  - "<b>Tutor</b>, Machine Learning (COMP30027), The University of Melbourne (Semester 1, 2026)"
+  - "<b>Teaching Assistant</b>, Sharif University of Technology: Linear Algebra, Numerical Computation, Data Structures and Algorithms (Head TA for quizzes), Programming Languages"
+
+service:
+  - "<b>Reviewer</b>: ICML, ICLR, CVPR, ECCV, IEEE TPAMI"

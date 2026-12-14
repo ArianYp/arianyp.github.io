@@ -1,0 +1,21 @@
+# Homepage "News" section, newest first. `text` accepts inline HTML.
+- date: "Sep 2026"
+  text: 'In Malmö for <strong>ECCV 2026</strong> to present <strong>HSFM</strong> and our one-and-only alignment paper 🇸🇪'
+- date: "2026"
+  text: '<strong>"MEND"</strong> received the <strong>Best Student Paper Runner-up</strong> award at <strong>DICTA 2026</strong> (Oral) — <a href="https://arxiv.org/abs/2609.39182" target="_blank" rel="noopener">arXiv</a>'
+- date: "2026"
+  text: 'Two papers accepted at <strong>NeurIPS 2026</strong>: <strong>"Latent Video Prediction for World Modeling"</strong> and <strong>"ORCA"</strong>'
+- date: "Jun 2026"
+  text: '<strong>"HSFM"</strong> (first author) and <strong>"Intermediate Text Representation Guided Text-to-Image Generation"</strong> accepted at <strong>ECCV 2026</strong> — <a href="https://arianyp.github.io/Feature-Space-Meta-Learning/" target="_blank" rel="noopener">Project Page</a>'
+- date: "Jan 2026"
+  text: '<strong>"GHOST: Hallucination-Inducing Image Generation for Multimodal LLMs"</strong> accepted at <strong>ICLR 2026</strong> — <a href="https://arxiv.org/abs/2509.25178" target="_blank" rel="noopener">arXiv</a>'
+- date: "Oct 2025"
+  text: 'Joined the <strong>Wellcome Sanger Institute</strong> as a Graduate Research Assistant, working with Mo Lotfollahi'
+- date: "Jun 2025"
+  text: '<strong>"DDB: Diffusion Driven Balancing to Address Spurious Correlations"</strong> accepted at <strong>ICCV 2025</strong> — <a href="https://arianyp.github.io/Diffusion-Driven-Balancing/" target="_blank" rel="noopener">Project Page</a>'
+- date: "Oct 2024"
+  text: 'Started my <strong>PhD</strong> at The University of Melbourne 🎓'
+- date: "Jun 2024"
+  text: '<strong>"Decompose-and-Compose"</strong> presented at <strong>CVPR 2024</strong> — <a href="https://sharif-ml-lab.github.io/Decompose-and-Compose/" target="_blank" rel="noopener">Project Page</a>'
+- date: "Feb 2024"
+  text: 'Completed my <strong>BSc in Computer Engineering</strong> at Sharif University of Technology'

@@ -1,0 +1,95 @@
+# Homepage "Publications" section. Wrap your own name in <b>...</b>.
+# Badge `style` is optional: "preprint" (outlined) or "spotlight" (gold).
+peer_reviewed:
+  - title: "GHOST: Hallucination-Inducing Image Generation for Multimodal LLMs"
+    url: https://arxiv.org/abs/2509.25178
+    badges:
+      - label: "ICLR 2026"
+    authors: "<b>Aryan Yazdan Parast*</b>, Parsa Hosseini*, Hesam Asadollahzadeh, Arshia Soltani Moakhar, Basim Azam, Soheil Feizi, Naveed Akhtar"
+    links:
+      - label: arXiv
+        url: https://arxiv.org/abs/2509.25178
+      - label: Code
+        url: https://github.com/sudoparsa/GHOST
+
+  - title: "HSFM: Hard-Set-Guided Feature-Space Meta-Learning for Robust Classification under Spurious Correlations"
+    url: https://arianyp.github.io/Feature-Space-Meta-Learning/
+    badges:
+      - label: "ECCV 2026"
+    authors: "<b>Aryan Yazdan Parast</b>, Khawar Islam, Soyoun Won, Basim Azam, Naveed Akhtar"
+    links:
+      - label: Project Page
+        url: https://arianyp.github.io/Feature-Space-Meta-Learning/
+
+  - title: "Latent Video Prediction for World Modeling: An Evaluation Uncovering Intriguing Favorable Evidence"
+    url: https://arxiv.org/abs/2605.15618
+    badges:
+      - label: "NeurIPS 2026"
+    authors: "Ali J. Alrasheed, <b>Aryan Yazdan Parast</b>, Basim Azam, James Bailey, Naveed Akhtar"
+    links:
+      - label: arXiv
+        url: https://arxiv.org/abs/2605.15618
+
+  - title: "ORCA: Hunting Compositional Failures in Text-to-Image Diffusion"
+    url: https://arxiv.org/abs/2610.09841
+    badges:
+      - label: "NeurIPS 2026"
+    authors: "Arshia Hemmat, Amirhossein Vahidi, Amitis Shidani, Mohammad Vali Sanian, Hesam Asadollahzadeh, <b>Aryan Yazdan Parast</b>, Mohammad Lotfollahi"
+    links:
+      - label: arXiv
+        url: https://arxiv.org/abs/2610.09841
+
+  - title: "Intermediate Text Representation Guided Text-to-Image Generation for Enhancing One-and-Only Alignment"
+    url: https://arxiv.org/abs/2606.30262
+    badges:
+      - label: "ECCV 2026"
+    authors: "Soyoun Won, <b>Aryan Yazdan Parast</b>, Basim Azam, Jean Honorio, Naveed Akhtar"
+    links:
+      - label: arXiv
+        url: https://arxiv.org/abs/2606.30262
+
+  - title: "MEND: Label-Free Detection, Localisation, and Correction of Latent Hallucination in World Models"
+    url: https://arxiv.org/abs/2609.39182
+    badges:
+      - label: "DICTA 2026"
+      - label: "Oral"
+        style: spotlight
+      - label: "Best Student Paper Runner-up"
+        style: spotlight
+    authors: "Ali J. Alrasheed, <b>Aryan Yazdan Parast</b>, Basim Azam, James Bailey, Naveed Akhtar"
+    links:
+      - label: arXiv
+        url: https://arxiv.org/abs/2609.39182
+
+  - title: "DDB: Diffusion Driven Balancing to Address Spurious Correlations"
+    url: https://arianyp.github.io/Diffusion-Driven-Balancing/
+    badges:
+      - label: "ICCV 2025"
+    authors: "<b>Aryan Yazdan Parast</b>, Basim Azam, Naveed Akhtar"
+    links:
+      - label: Project Page
+        url: https://arianyp.github.io/Diffusion-Driven-Balancing/
+
+  - title: "Decompose-and-Compose: A Compositional Approach to Mitigating Spurious Correlation"
+    url: https://sharif-ml-lab.github.io/Decompose-and-Compose/
+    badges:
+      - label: "CVPR 2024"
+    authors: "Fahimeh Hosseini Noohdani, Parsa Hosseini*, <b>Aryan Yazdan Parast*</b>, Hamidreza Yaghoubi Araghi, Mahdieh Soleymani Baghshah"
+    links:
+      - label: Project Page
+        url: https://sharif-ml-lab.github.io/Decompose-and-Compose/
+      - label: arXiv
+        url: https://arxiv.org/abs/2402.18919
+      - label: Code
+        url: https://github.com/fhn98/DaC
+
+preprints:
+  - title: "Shortest-Path Flow Matching with Mixture-Conditioned Bases for OOD Generalization to Unseen Conditions"
+    url: https://arxiv.org/abs/2601.11827
+    badges:
+      - label: "Preprint"
+        style: preprint
+    authors: "Andrea Rubbi, Amir Akbarnejad, Mohammad Vali Sanian, <b>Aryan Yazdan Parast</b>, Hesam Asadollahzadeh, Arian Amani, Naveed Akhtar, S. Cooper, A. Bassett, Pietro Liò, Lassi Paavolainen, Sattar Vakili, Mohammad Lotfollahi"
+    links:
+      - label: arXiv
+        url: https://arxiv.org/abs/2601.11827
